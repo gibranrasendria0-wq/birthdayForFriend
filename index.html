@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Untuk Zahra 💕</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Great+Vibes&family=Pacifico&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <!-- Music -->
+  <audio id="bg-music" loop preload="auto">
+    <source src="music.mp3" type="audio/mpeg" />
+  </audio>
+
+  <!-- Floating hearts & balloons -->
+  <div class="floating-stuff" id="floating"></div>
+  <canvas id="confetti-canvas"></canvas>
+
+  <!-- ========== PAGE 1 : SURAT CINTA ========== -->
+  <section id="page1" class="page page1 active">
+    <div class="letter-wrapper">
+      <div class="letter">
+        <div class="letter-header">
+          <span class="seal">💌</span>
+          <p class="to">Untuk : Zahra Kesya Fanisaul Fadhila</p>
+        </div>
+
+        <div class="letter-body">
+          <p class="greeting">Hai Zahra...</p>
+          <p>
+            Aku nulis ini khusus buat kamu. Di antara banyaknya hari, ada satu hari yang bikin dunia terasa lebih manis — hari di mana kamu lahir.
+          </p>
+          <p>
+            Terima kasih sudah hadir di dunia ini. Terima kasih sudah jadi kamu yang hangat, yang kuat, yang selalu punya cahaya sendiri.
+          </p>
+          <p class="signature-text">
+            Dengan penuh rasa sayang,<br />
+            <span class="sign">Dari seseorang yang peduli padamu 💕</span>
+          </p>
+        </div>
+
+        <button id="love-btn" class="love-btn">
+          <span>I Love You</span>
+          <span class="heart-icon">💗</span>
+        </button>
+
+        <p class="hint">Klik tombol di atas untuk membuka kejutan</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PAGE 2 : ULTAH ========== -->
+  <section id="page2" class="page page2">
+    <div class="page2-content">
+      <!-- Music toggle -->
+      <button id="music-btn" class="music-btn" title="Musik">
+        <span id="music-icon">🔊</span>
+      </button>
+
+      <header class="header">
+        <p class="subtitle">✦ Happy Birthday ✦</p>
+        <h1 class="title">Selamat Ulang Tahun</h1>
+        <p class="age">ke-<span class="highlight">19</span></p>
+      </header>
+
+      <div class="photo-section">
+        <div class="photo-frame">
+          <img src="photo.png" alt="Zahra" class="photo" />
+          <div class="photo-glow"></div>
+        </div>
+        <h2 class="name">Zahra Kesya Fanisaul Fadhila</h2>
+        <p class="date">26 Agustus</p>
+      </div>
+
+      <div class="typewriter-box">
+        <p id="typewriter"></p>
+        <span class="cursor">|</span>
+      </div>
+
+      <button id="gift-btn" class="gift-btn">
+        <span class="gift-icon">🎁</span>
+        <span class="gift-text">Buka Hadiah Spesial</span>
+      </button>
+
+      <div id="surprise" class="surprise hidden">
+        <div class="surprise-card">
+          <h3>💌 Pesan Spesial Untukmu</h3>
+          <p>
+            Hai Zahra... Di hari spesialmu yang ke-19 ini, semoga kau selalu dilimpahi kebahagiaan, kesehatan, dan keberkahan. 
+            Semoga setiap langkahmu dipermudah, setiap doamu dikabulkan, dan setiap mimpimu perlahan menjadi kenyataan.
+          </p>
+          <p>
+            Terima kasih sudah menjadi versi terbaik dari dirimu. Tetaplah bersinar, tetaplah menjadi pribadi yang hangat dan kuat. 
+            Dunia butuh lebih banyak orang sepertimu ✨
+          </p>
+          <p class="closing">
+            Selamat ulang tahun, Zahra!<br />
+            Semoga tahun ke-19 ini jadi babak baru yang indah 🌸
+          </p>
+          <div class="hearts">💖 ✨ 🎂 🎈 💜</div>
+        </div>
+      </div>
+
+      <div class="info-card">
+        <div class="info-item">
+          <span class="info-label">Tanggal</span>
+          <span class="info-value">26 Agustus</span>
+        </div>
+        <div class="info-item">
+          <span class="info-label">Usia</span>
+          <span class="info-value">19 Tahun</span>
+        </div>
+        <div class="info-item">
+          <span class="info-label">Status</span>
+          <span class="info-value">Merayakan! 🎉</span>
+        </div>
+      </div>
+
+      <footer class="footer">
+        <p>Dibuat dengan 💕 untuk Zahra</p>
+      </footer>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
